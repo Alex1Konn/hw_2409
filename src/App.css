@@ -1,0 +1,6 @@
+.highlight {
+  background-color: lightblue;
+  padding: 10px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
